@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+
+body{
+    background: #222222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    position: relative;
+    width: 1000px;
+    height: auto;
+    margin: 35px;
+    display: flex;
+}
+
+.container .left{
+    width: 350px;
+    position: relative;
+    background: #ffffff;
+    padding: 40px;
+}
+
+.container .left .profile{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #007aff;
+}
+
+.container .left .profile .dp img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.container .left .profile .dp{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 10px;
+    border: 2px solid #007aff;
+
+}
+
+.container .left .profile h2{
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.container .left .profile h5{
+    color: #272727;
+    margin-bottom: 5px;
+}
+
+.img{
+    width: 150px;
+
+}
+
+.container .left .contact ul{
+    margin: 40px 0 0 0;
+    list-style: none;
+}
+
+.container .left .contact ul li{
+    display: flex;
+}
+
+.container .left .contact ul li i{
+    margin: 0 15px 25px 0;
+    color: #007aff;
+}
+
+.container .left .contact ul li p{
+    margin: 0 0 25px 0;
+    align-items: center;
+    color: #222222;
+}
+
+.container .left .education h3{
+    margin: 25px 0 25px 0;
+    color: #222222;
+
+}
+
+.container .left .education .e_box{
+    margin-bottom: 30px;
+}
+
+.container .left .education .e_box h4{
+    color: #007aff;
+}
+
+.container .left .education .e_box .course{
+    color: #222222;
+    font-size: 17px;
+    margin-top: 10px;
+    line-height: 22px;
+    margin-bottom: 6px;
+
+}
+
+.container .left .education .e_box p{
+    color: #222222;
+    font-size: 13px;
+    margin-bottom: 20px;
+
+}
+
+.container .left .languages{
+    color: #222222;
+}
+
+.container .left .languages h3{
+    margin: 50px 0 25px 0;
+
+
+}
+
+.container .left .languages ul{
+    list-style: none;
+}
+
+.container .left .languages ul li{
+    display: flex;
+    flex-direction: column;
+    margin: 18px 0;
+}
+
+.container .left .languages ul li p{
+    margin-bottom: 18px;
+}
+
+.container .left .languages ul li .line{
+    width: 100%;
+    height: 4px;
+    border-radius: 10px;
+    background: #9198a0;
+}
+
+.container .left .languages ul li .line div{
+    width: 90%;
+    height: 4px;
+    border-radius: 10px;
+    background: #007aff;
+}
+
+.container .left .languages ul li .line div.two{
+    width: 70%;
+    height: 4px;
+    border-radius: 10px;
+    background: #007aff;
+}
+
+.container .left .languages ul li .line div.three{
+    width: 50%;
+    height: 4px;
+    border-radius: 10px;
+    background: #007aff;
+}
+
+/* Line */
+.container .ve_line{
+    width: 2px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+
+}
+
+.container .ve_line .blue_line{
+    width: 2px;
+    height: 95%;
+    border-radius: 10px;
+    background: #007aff;
+}
+
+/*Right side */
+.container .right{
+    width: 100%;
+    position: relative;
+    background: #ffffff;
+    padding: 40px;
+}
+
+.container .right .objective .head_name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.container .right .objective .head_name h1{
+    font-size: 25px;
+    color: #222222;
+
+}
+
+.container .right .objective .head_name hr{
+    width: 75%;
+    height: 2px;
+    background: #007aff;
+    border: 0;
+}
+
+.container .right .objective p{
+    color: #222222;
+    font-size: 17px;
+    line-height: 23px;
+    margin-top: 30px;    
+}
+
+.container .right .experience{
+    margin-top: 40px;
+
+}
+
+.container .right .experience .head_name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container .right .experience .head_name h1{
+    color: #222222;
+    font-size: 25px;
+
+}
+
+.container .right .experience .head_name hr{
+    width: 72%;
+    height: 2px;
+    background: #007aff;
+    border: 0;
+}
+
+.container .right .experience .work_box .work{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+
+}
+
+.container .right .experience .work_box .work .w_date h4{
+    color: #007aff;
+}
+
+.container .right .experience .work_box .work .w_date p{
+    color: #222222;
+    margin-top: 5px;
+    font-size: 13px;
+
+}
+
+.container .right .experience .work_box .work .w_job h2{
+    color: #222222;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+}
+
+.container .right .experience .work_box .work .w_job p{
+    color: #222222;
+    width: 450px;
+    font-size: 13px;
+    line-height: 23px;
+}
+
+.container .right .skill{
+    margin-top: 40px;
+
+}
+
+.container .right .skill .head_name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.container .right .skill .head_name h1{
+    color: #222222;
+    font-size: 25px;
+}
+
+.container .right .skill .head_name hr{
+    width: 50%;
+    height: 2px;
+    background: #007aff;
+    border: 0;
+}
+
+.container .right .skill ul{
+    list-style: none;
+}
+
+.container .right .skill ul li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.container .right .skill ul li p{
+    color: #222222;
+    font-weight: bold;
+    font-size: 13px;
+
+}
+
+.container .right .skill ul li .s_line{
+    width: 360px;
+    height: 5px;
+    background: #9198a0;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_1{
+    width: 80%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_2{
+    width: 90%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_3{
+    width: 95%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_4{
+    width: 75%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_5{
+    width: 85%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+.container .right .skill ul li .s_line .s_b_line_6{
+    width: 55%;
+    height: 5px;
+    background: #007aff;
+    border-radius: 10px;
+}
+
+
+
+
+
+
